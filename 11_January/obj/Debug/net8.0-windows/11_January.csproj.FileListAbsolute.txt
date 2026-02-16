@@ -1,0 +1,34 @@
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\bin\Debug\net8.0-windows\11_January.exe
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\bin\Debug\net8.0-windows\11_January.deps.json
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\bin\Debug\net8.0-windows\11_January.runtimeconfig.json
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\bin\Debug\net8.0-windows\11_January.dll
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\bin\Debug\net8.0-windows\11_January.pdb
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\_11_January.Forms.EmployeeCardForm.resources
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\_11_January.Forms.MainForm.resources
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\11_January.csproj.GenerateResource.cache
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\11_January.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\11_January.AssemblyInfoInputs.cache
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\11_January.AssemblyInfo.cs
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\11_January.csproj.CoreCompileInputs.cache
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\11_January.dll
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\refint\11_January.dll
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\11_January.pdb
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\11_January.genruntimeconfig.cache
+C:\Users\Akhmetov_i\Documents\ST-3\11_January\11_January\obj\Debug\net8.0-windows\ref\11_January.dll
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\bin\Debug\net8.0-windows\11_January.exe
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\bin\Debug\net8.0-windows\11_January.deps.json
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\bin\Debug\net8.0-windows\11_January.runtimeconfig.json
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\bin\Debug\net8.0-windows\11_January.dll
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\bin\Debug\net8.0-windows\11_January.pdb
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\_11_January.Forms.EmployeeCardForm.resources
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\_11_January.Forms.MainForm.resources
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\11_January.csproj.GenerateResource.cache
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\11_January.GeneratedMSBuildEditorConfig.editorconfig
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\11_January.AssemblyInfoInputs.cache
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\11_January.AssemblyInfo.cs
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\11_January.csproj.CoreCompileInputs.cache
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\11_January.dll
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\refint\11_January.dll
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\11_January.pdb
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\11_January.genruntimeconfig.cache
+D:\Работа с формами\Проект за 11 янв\11_January\11_January\obj\Debug\net8.0-windows\ref\11_January.dll

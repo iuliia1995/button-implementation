@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|c:\\users\\akhmetov_i\\documents\\st-3\\11_january\\11_january\\forms\\employeecardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|solutionrelative:11_january\\forms\\employeecardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_january\\forms\\employeecardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|solutionrelative:11_january\\forms\\employeecardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|c:\\users\\akhmetov_i\\documents\\st-3\\11_january\\11_january\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|solutionrelative:11_january\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_january\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|solutionrelative:11_january\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|c:\\users\\akhmetov_i\\documents\\st-3\\11_january\\11_january\\forms\\employeecardform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|solutionrelative:11_january\\forms\\employeecardform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|c:\\users\\akhmetov_i\\documents\\st-3\\11_january\\11_january\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F09E76-5D5F-4BE3-92A4-A906AF49DAF0}|11_January\\11_January.csproj|solutionrelative:11_january\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeCardForm.cs",
+              "DocumentMoniker": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\EmployeeCardForm.cs",
+              "RelativeDocumentMoniker": "11_January\\Forms\\EmployeeCardForm.cs",
+              "ToolTip": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\EmployeeCardForm.cs",
+              "RelativeToolTip": "11_January\\Forms\\EmployeeCardForm.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwCIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T14:51:20.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "11_January\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\MainForm.cs",
+              "RelativeToolTip": "11_January\\Forms\\MainForm.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwCQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T14:48:08.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeCardForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\EmployeeCardForm.Designer.cs",
+              "RelativeDocumentMoniker": "11_January\\Forms\\EmployeeCardForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\EmployeeCardForm.Designer.cs",
+              "RelativeToolTip": "11_January\\Forms\\EmployeeCardForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T14:47:21.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Program.cs",
+              "RelativeDocumentMoniker": "11_January\\Program.cs",
+              "ToolTip": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Program.cs",
+              "RelativeToolTip": "11_January\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T04:32:32.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "11_January\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "11_January\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T04:32:13.795Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeCardForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\EmployeeCardForm.cs",
+              "RelativeDocumentMoniker": "11_January\\Forms\\EmployeeCardForm.cs",
+              "ToolTip": "C:\\Users\\Akhmetov_i\\Documents\\ST-3\\11_January\\11_January\\Forms\\EmployeeCardForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "11_January\\Forms\\EmployeeCardForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T04:32:12.423Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
